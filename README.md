@@ -1,25 +1,52 @@
-# Colour Cannon - Holi Street
-A 60-second arcade game: mix gulal colours, splash moving mural panels and bring a grey street to life.
-Made with Godot 4 (Compatibility renderer). All art and sound are generated in code.
+# Colour Cannon — Holi Festival
 
-## Controls
-1/2/3: red/yellow/blue (two to mix) | Left-click: shoot | 0, Space or right-click: clear | P/Esc: pause
+A festival-themed arcade game built with Godot 4 and GDScript. Colour Cannon brings Holi’s celebration of colour into a fast-paced game of aiming, shooting and matching colours.
 
-## Run
-Import `project.godot` in Godot 4.x and press F5.
+The experience opens with a stylised 3D Holi street intro before transitioning into the arcade game.
 
-## 30-second pitch
-"Holi is about colour changing a whole street, so we made colour the mechanic.
-You don't just shoot targets: you mix each shade under time pressure, then lead your shot.
-Every hit permanently repaints the neighbourhood, so your score is something you can see.
-It's a one-minute, play-again arcade game, with every visual and sound built in code."
+## Play the game
 
-## Testing checklist
-- [ ] Menu, How to Play, Back and sound toggle work
-- [ ] 1+2 orange, 1+3 purple, 2+3 green; clear works
-- [ ] Right colour scores and paints a building; wrong colour and misses cost a life
-- [ ] Fifth hit in a row shows the rainbow and adds 500
-- [ ] Pause and resume freeze and continue the game
-- [ ] Round ends at 0 seconds and at 0 lives; Replay resets everything
-- [ ] High score survives closing and reopening
-- [ ] Web build: clicks line up after resizing and in fullscreen; sound plays
+[Launch Colour Cannon](<https://siddhi-kapoor.github.io/colour-cannon/>)
+
+## How to play
+
+1. Click Play on the main menu.
+2. Watch the Holi intro or skip it to go straight to the game.
+3. Select a colour, aim at the moving targets and click to shoot.
+4. Match the target colours, build your score and avoid losing lives.
+
+## What makes it different
+
+- Holi-inspired gameplay: Colour is part of the scoring mechanic, not just the background.
+- Festival introduction: A 3D street scene uses a moving camera, festive decorations and bursts of colour.
+- Quick arcade rounds: Moving targets, a timer and limited lives keep each round focused.
+- Replayable design: Players can try for a higher score and skip the intro on subsequent rounds.
+
+## Built with
+
+- Godot 4
+- GDScript
+- 2D arcade gameplay and a 3D introduction
+
+## Run locally
+
+1. Clone this repository or download it as a ZIP.
+2. Open Godot 4.
+3. Select Import and choose the repository’s project.godot file.
+4. Open the project and press F5.
+
+## Project structure
+
+``` text
+colour-cannon/
+├── project.godot
+├── main.tscn
+├── main.gd
+├── main.gd.uid
+├── README.md
+└── .gitignore
+```
+
+## Development notes
+
+The design pairs a short festival scene with a simple arcade loop. The goal is to make the Holi theme visible both in the introduction and in the player’s main action: choosing and matching colours.
